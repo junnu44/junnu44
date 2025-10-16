@@ -34,9 +34,5 @@
 
 <h3 align="left">Support: if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈</h3>
 <p><a href="https://www.buymeacoffee.com/junnu44"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="junnu44" /></a></p><br><br>
-
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=junnu44&show_icons=true&locale=en&layout=compact" alt="junnu44" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=junnu44&show_icons=true&locale=en" alt="junnu44" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=junnu44&" alt="junnu44" /></p>
